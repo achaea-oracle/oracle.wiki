@@ -1,0 +1,1 @@
+Welcome to the oracle wiki! Explore the pages for more information.
